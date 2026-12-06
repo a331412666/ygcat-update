@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "已支持应用内更新。",
+  "notice": "播放体验优化。",
   "update": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.1/YGCat_1.0.1.apk",
-    "changelog": "会动的猫：首页与我的页头像改为 Canvas 动画（眨眼/瞳孔追光/耳朵抖/呼吸）；新增应用内更新（设置 → 检查更新），支持 8 段并发下载与 sha256 校验。",
-    "sha256": "d988aec9fe3331943fc21806c9865dd01423abfa29ae8873c9ad62fa9b1f385c",
+    "versionCode": 3,
+    "versionName": "1.0.2",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.2/YGCat_1.0.2.apk",
+    "changelog": "播放页：快进/快退步长改为 30 秒（遥控器方向键、画面手势、新增的 30s 按钮）；顶部显示北京时间实时时钟；顶部常驻提示「请勿相信视频中的广告」。",
+    "sha256": "899c8597b87ad5901dd48010f4ee5d1aaa0cd8d45c574f8d446ecf80be114e71",
     "force": false,
     "mirrors": []
   }
