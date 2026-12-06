@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "YGCat 已启用自有更新源。",
+  "notice": "已支持应用内更新。",
   "update": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.0/YGCat_1.0.0.apk",
-    "changelog": "首个自维护版本：可爱风 UI、会动的猫、内置订阅源、应用内更新。",
-    "sha256": "db545201ee62b51d9d85ddc3f517f00316a3987bb576dc97b8f493d4edab174f",
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.1/YGCat_1.0.1.apk",
+    "changelog": "会动的猫：首页与我的页头像改为 Canvas 动画（眨眼/瞳孔追光/耳朵抖/呼吸）；新增应用内更新（设置 → 检查更新），支持 8 段并发下载与 sha256 校验。",
+    "sha256": "d988aec9fe3331943fc21806c9865dd01423abfa29ae8873c9ad62fa9b1f385c",
     "force": false,
     "mirrors": []
   }
