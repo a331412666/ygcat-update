@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "notice": "YGCat 已启用自有更新源。",
+  "update": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.0/YGCat_1.0.0.apk",
+    "changelog": "首个自维护版本：可爱风 UI、会动的猫、内置订阅源、应用内更新。",
+    "sha256": "db545201ee62b51d9d85ddc3f517f00316a3987bb576dc97b8f493d4edab174f",
+    "force": false,
+    "mirrors": []
+  }
+}
