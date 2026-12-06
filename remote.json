@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "播放体验优化。",
+  "notice": "播放页提示与快进修复。",
   "update": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.2/YGCat_1.0.2.apk",
-    "changelog": "播放页：快进/快退步长改为 30 秒（遥控器方向键、画面手势、新增的 30s 按钮）；顶部显示北京时间实时时钟；顶部常驻提示「请勿相信视频中的广告」。",
-    "sha256": "899c8597b87ad5901dd48010f4ee5d1aaa0cd8d45c574f8d446ecf80be114e71",
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.3/YGCat_1.0.3.apk",
+    "changelog": "播放页：广告提示改为进入播放时弹窗 2 秒自动消失；快进/快退增加失败提示（外部播放器/时长未知时给出说明），单按钮 30 秒。",
+    "sha256": "c3966c50204e23affcc466454307d05724b19efbc6c26b5d388119b059e9bb0c",
     "force": false,
     "mirrors": []
   }
