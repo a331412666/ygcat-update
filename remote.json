@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "播放页提示与快进修复。",
+  "notice": "新增启动密匙保护。",
   "update": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.3/YGCat_1.0.3.apk",
-    "changelog": "播放页：广告提示改为进入播放时弹窗 2 秒自动消失；快进/快退增加失败提示（外部播放器/时长未知时给出说明），单按钮 30 秒。",
-    "sha256": "c3966c50204e23affcc466454307d05724b19efbc6c26b5d388119b059e9bb0c",
+    "versionCode": 5,
+    "versionName": "1.0.4",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.4/YGCat_1.0.4.apk",
+    "changelog": "新增启动密匙：进入软件需输入 4 位数字密匙，错满 3 次自动退出。",
+    "sha256": "f4a2c13b3c28ec5db33086c4df5554f5c555dee5ed83b34546e674de1ac00ccc",
     "force": false,
     "mirrors": []
   }
