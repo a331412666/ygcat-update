@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "修复快进快退。",
+  "notice": "精简设置，播放统一走内置。",
   "update": {
-    "versionCode": 7,
-    "versionName": "1.0.6",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.6/YGCat_1.0.6.apk",
-    "changelog": "修复快进/快退无效：时长未知时不再放弃 seek，改为直接按当前位置跳转并显示目标时间。",
-    "sha256": "f9e9df678baaaf9c25bd88d56a40283e9821c67869947d76156275603ccba76e",
+    "versionCode": 8,
+    "versionName": "1.0.7",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.7/YGCat_1.0.7.apk",
+    "changelog": "移除设置项：弹幕显示、弹幕样式、弹幕接口、EPG 节目单地址、直播信息叠加；播放器强制使用原生内置 ExoPlayer（不再支持第三方播放器），快进快退恢复正常。",
+    "sha256": "f726ef76ddb77dba6c7c1153b6db755524dde8f179cd072e4eae6406c9552504",
     "force": false,
     "mirrors": []
   }
