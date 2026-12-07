@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "精简设置，播放统一走内置。",
+  "notice": "打开就有内容，不用等。",
   "update": {
-    "versionCode": 8,
-    "versionName": "1.0.7",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.7/YGCat_1.0.7.apk",
-    "changelog": "移除设置项：弹幕显示、弹幕样式、弹幕接口、EPG 节目单地址、直播信息叠加；播放器强制使用原生内置 ExoPlayer（不再支持第三方播放器），快进快退恢复正常。",
-    "sha256": "f726ef76ddb77dba6c7c1153b6db755524dde8f179cd072e4eae6406c9552504",
+    "versionCode": 9,
+    "versionName": "1.0.8",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.8/YGCat_1.0.8.apk",
+    "changelog": "首页优化：启动即拉源并预热首屏；首页数据落盘缓存，冷启动先显示上次内容；设置项精简后续稳定。",
+    "sha256": "d245980eda170b51b9194068737050e84bdaed1e2bd498fa9c02ebd70da66f9c",
     "force": false,
     "mirrors": []
   }
