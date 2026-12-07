@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "打开就有内容，不用等。",
+  "notice": "首页更快更一致。",
   "update": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.8/YGCat_1.0.8.apk",
-    "changelog": "首页优化：启动即拉源并预热首屏；首页数据落盘缓存，冷启动先显示上次内容；设置项精简后续稳定。",
-    "sha256": "d245980eda170b51b9194068737050e84bdaed1e2bd498fa9c02ebd70da66f9c",
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.9/YGCat_1.0.9.apk",
+    "changelog": "修复：首页顶部在有缓存内容时仍显示「无片源」；预热改为首帧后延 300ms 启动、轮询改为先密后疏，冷启动回到 300ms 级。",
+    "sha256": "54fcdbc5d90f0ace1dea46a43e057c89371ab8aa4d5c055b1f546798d463a312",
     "force": false,
     "mirrors": []
   }
