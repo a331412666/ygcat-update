@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "密匙只在首次安装时输入一次。",
+  "notice": "修复快进快退。",
   "update": {
-    "versionCode": 6,
-    "versionName": "1.0.5",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.5/YGCat_1.0.5.apk",
-    "changelog": "密匙改为仅首次安装校验：输入正确一次后永久记住，之后启动直接进入。",
-    "sha256": "6c75f19339141ba3f22945abe2186dcc65add259bb501220ab387e399d4575c7",
+    "versionCode": 7,
+    "versionName": "1.0.6",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.6/YGCat_1.0.6.apk",
+    "changelog": "修复快进/快退无效：时长未知时不再放弃 seek，改为直接按当前位置跳转并显示目标时间。",
+    "sha256": "f9e9df678baaaf9c25bd88d56a40283e9821c67869947d76156275603ccba76e",
     "force": false,
     "mirrors": []
   }
