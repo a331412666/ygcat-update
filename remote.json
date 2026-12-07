@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "首页更快更一致。",
+  "notice": "首页进一步提速。",
   "update": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.0.9/YGCat_1.0.9.apk",
-    "changelog": "修复：首页顶部在有缓存内容时仍显示「无片源」；预热改为首帧后延 300ms 启动、轮询改为先密后疏，冷启动回到 300ms 级。",
-    "sha256": "54fcdbc5d90f0ace1dea46a43e057c89371ab8aa4d5c055b1f546798d463a312",
+    "versionCode": 11,
+    "versionName": "1.1.0",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.0/YGCat_1.1.0.apk",
+    "changelog": "首屏只渲染 30 条内容（滚动到底再拉下一页）、缓存分类上限 20 个，首屏更快。",
+    "sha256": "b04f9215f83c98c625a4a7c1ae4ec215f9cfdafbb61325f7cf1fc3160029c851",
     "force": false,
     "mirrors": []
   }
