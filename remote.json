@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "缓存健壮性加固。",
+  "notice": "首页无片源已修。",
   "update": {
-    "versionCode": 13,
-    "versionName": "1.1.2",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.2/YGCat_1.1.2.apk",
-    "changelog": "Bug 复查修复：缓存文件损坏/截断时 Gson 可能注入 null 到非空字段，防御过滤站点/分类/条目，避免首页崩溃。",
-    "sha256": "ef99122b032e2d5448d9648b1097157985827dc3087b3c22045e5da111f1e602",
+    "versionCode": 14,
+    "versionName": "1.1.3",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.3/YGCat_1.1.3.apk",
+    "changelog": "修复首页无片源：warmHome 改为 loadSubscription 成功后串行调用，避免 resetHomeState 清掉预热数据；首页内容能正常显示了。",
+    "sha256": "c9014d3e538dfef17151f29d4a316ae3845835e766333e739076e34341cb9a92",
     "force": false,
     "mirrors": []
   }
