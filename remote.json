@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "首页进一步提速。",
+  "notice": "清理冗余，补全缓存字段。",
   "update": {
-    "versionCode": 11,
-    "versionName": "1.1.0",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.0/YGCat_1.1.0.apk",
-    "changelog": "首屏只渲染 30 条内容（滚动到底再拉下一页）、缓存分类上限 20 个，首屏更快。",
-    "sha256": "b04f9215f83c98c625a4a7c1ae4ec215f9cfdafbb61325f7cf1fc3160029c851",
+    "versionCode": 12,
+    "versionName": "1.1.1",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.1/YGCat_1.1.1.apk",
+    "changelog": "Bug 修复：删除首页未使用的 import；首页缓存恢复的条目补全分类/年份/地区字段，缓存内容不再丢标签信息；首页各入口与缓存一致性复查。",
+    "sha256": "d57b5207f2dfab3c6668f0af10ee422d080084179034beb9e8bfe423994d9ea7",
     "force": false,
     "mirrors": []
   }
