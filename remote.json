@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "清理冗余，补全缓存字段。",
+  "notice": "缓存健壮性加固。",
   "update": {
-    "versionCode": 12,
-    "versionName": "1.1.1",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.1/YGCat_1.1.1.apk",
-    "changelog": "Bug 修复：删除首页未使用的 import；首页缓存恢复的条目补全分类/年份/地区字段，缓存内容不再丢标签信息；首页各入口与缓存一致性复查。",
-    "sha256": "d57b5207f2dfab3c6668f0af10ee422d080084179034beb9e8bfe423994d9ea7",
+    "versionCode": 13,
+    "versionName": "1.1.2",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.2/YGCat_1.1.2.apk",
+    "changelog": "Bug 复查修复：缓存文件损坏/截断时 Gson 可能注入 null 到非空字段，防御过滤站点/分类/条目，避免首页崩溃。",
+    "sha256": "ef99122b032e2d5448d9648b1097157985827dc3087b3c22045e5da111f1e602",
     "force": false,
     "mirrors": []
   }
