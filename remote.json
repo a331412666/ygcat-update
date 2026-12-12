@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "修复首页崩溃。",
+  "notice": "首页首帧即有内容。",
   "update": {
-    "versionCode": 15,
-    "versionName": "1.1.4",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.4/YGCat_1.1.4.apk",
-    "changelog": "修复崩溃：primeHomeFromCache 在 init 里调用时 homeItemsState 尚未初始化导致 NPE；改为 NavHost 构造后触发。",
-    "sha256": "966cf0750d0e7d008f228c5d0d106f37a1f93b868e3cbb552e8ae213b298078d",
+    "versionCode": 16,
+    "versionName": "1.1.5",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.5/YGCat_1.1.5.apk",
+    "changelog": "修复首页无片源：primeHomeFromCache 改为 remember 块内同步执行，首帧前缓存数据已到位，顶部不再闪「无片源」。",
+    "sha256": "240f73b3e643efd334a346aee1b6ba2bdb29ff1ece62ab4e0ffa59be3c191a3c",
     "force": false,
     "mirrors": []
   }
