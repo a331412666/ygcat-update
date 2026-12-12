@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "首页无片源已修。",
+  "notice": "修复首页崩溃。",
   "update": {
-    "versionCode": 14,
-    "versionName": "1.1.3",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.3/YGCat_1.1.3.apk",
-    "changelog": "修复首页无片源：warmHome 改为 loadSubscription 成功后串行调用，避免 resetHomeState 清掉预热数据；首页内容能正常显示了。",
-    "sha256": "c9014d3e538dfef17151f29d4a316ae3845835e766333e739076e34341cb9a92",
+    "versionCode": 15,
+    "versionName": "1.1.4",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.4/YGCat_1.1.4.apk",
+    "changelog": "修复崩溃：primeHomeFromCache 在 init 里调用时 homeItemsState 尚未初始化导致 NPE；改为 NavHost 构造后触发。",
+    "sha256": "966cf0750d0e7d008f228c5d0d106f37a1f93b868e3cbb552e8ae213b298078d",
     "force": false,
     "mirrors": []
   }
