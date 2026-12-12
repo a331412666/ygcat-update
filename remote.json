@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "去直播，加多源管理。",
+  "notice": "去添加源按钮+点视频直接播放。",
   "update": {
-    "versionCode": 17,
-    "versionName": "1.2.0",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.2.0/YGCat_1.2.0.apk",
-    "changelog": "去掉直播功能；首页图标旁加「添加源」按钮，支持多源管理与自动切换（超时秒数可设，默认8秒）。",
-    "sha256": "2255b737f86cdd69d80cc31bbab42e19299dc7f0d7432259bf690b990dbde315",
+    "versionCode": 18,
+    "versionName": "1.2.1",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.2.1/YGCat_1.2.1.apk",
+    "changelog": "去掉首页添加源按钮；优化首页视频点击直接加载线路自动选最优源进播放器，跳过详情页。",
+    "sha256": "f1e456accab5c50c2af2a8da23c37c73eb315acb48b31849f4783d59027d1b2c",
     "force": false,
     "mirrors": []
   }
