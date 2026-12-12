@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "notice": "首页首帧即有内容。",
+  "notice": "去直播，加多源管理。",
   "update": {
-    "versionCode": 16,
-    "versionName": "1.1.5",
-    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.1.5/YGCat_1.1.5.apk",
-    "changelog": "修复首页无片源：primeHomeFromCache 改为 remember 块内同步执行，首帧前缓存数据已到位，顶部不再闪「无片源」。",
-    "sha256": "240f73b3e643efd334a346aee1b6ba2bdb29ff1ece62ab4e0ffa59be3c191a3c",
+    "versionCode": 17,
+    "versionName": "1.2.0",
+    "apkUrl": "https://github.com/a331412666/ygcat-update/releases/download/1.2.0/YGCat_1.2.0.apk",
+    "changelog": "去掉直播功能；首页图标旁加「添加源」按钮，支持多源管理与自动切换（超时秒数可设，默认8秒）。",
+    "sha256": "2255b737f86cdd69d80cc31bbab42e19299dc7f0d7432259bf690b990dbde315",
     "force": false,
     "mirrors": []
   }
